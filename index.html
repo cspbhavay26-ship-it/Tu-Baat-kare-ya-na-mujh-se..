@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Everything</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="heart-container" id="heartContainer"></div>
+
+    <div id="overlay">
+        <div class="glass-loader">
+            <p>For you, always.</p>
+            <button id="startBtn">Click to Begin</button>
+        </div>
+    </div>
+
+    <div id="main-content" class="hidden">
+        <div class="content-wrapper">
+            <div id="lyric-line" class="lyrics"></div>
+
+            <div id="letter" class="letter-card">
+                <div class="rose-icon">🌹</div>
+                <h2>To My Dearest,</h2>
+                <p>I’ve been sitting in the silence, replaying every moment. This distance between us is a weight I can no longer carry alone.</p>
+                
+                <p class="highlight-text">What was my mistake, my love? What went wrong?</p>
+                
+                <p>You are my home. Whatever it takes to fix this, I am ready. I just want "us" back.</p>
+                
+                <div class="choices">
+                    <p>Will you talk to me?</p>
+                    <button class="choice-btn" onclick="alert('I am waiting for you. Please text me.')">Yes</button>
+                    <button class="choice-btn" onclick="alert('I will wait until you are ready.')">I need time</button>
+                </div>
+                
+                <p class="signature">Always yours.</p>
+            </div>
+        </div>
+    </div>
+
+    <audio id="bgMusic" src="Bulleya.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
